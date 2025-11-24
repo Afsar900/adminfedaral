@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Admin Dashboard</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="topbar">
+    <div class="logo">FH</div>
+    <div style="flex:1">
+      <div style="font-weight:700">Admin Panel</div>
+      <div style="font-size:13px;opacity:0.9">Secure study dashboard</div>
+    </div>
+    <div class="profile">
+      <div class="avatar">A</div>
+      <div class="small">Admin</div>
+    </div>
+  </div>
+
+  <div class="container">
+    <!-- Headline block (REPLACED) -->
+    <div class="header-card">
+      <div>
+        <div class="headline-title">VAI KO VULNA MAT</div>
+        <div class="headline-sub">Admin Control Dashboard</div>
+      </div>
+      <div class="stats">
+        <div class="stat">
+          <div style="font-size:18px;font-weight:700" id="totalUsers">0</div>
+          <div class="small">Total Submissions</div>
+        </div>
+        <div class="stat">
+          <div style="font-size:18px;font-weight:700" id="todayCount">0</div>
+          <div class="small">Today</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div style="display:flex;justify-content:space-between;align-items:center">
+        <h3 style="margin:0">User Submissions</h3>
+        <div class="actions">
+          <button class="btn" id="refreshBtn">Refresh</button>
+        </div>
+      </div>
+      <table class="table" style="margin-top:12px">
+        <thead>
+          <tr><th>User ID</th><th>Mobile</th><th>Time</th></tr>
+        </thead>
+        <tbody id="userTable"></tbody>
+      </table>
+    </div>
+
+    <div class="card" style="margin-top:18px">
+      <h3 style="margin:0 0 12px 0">Notes</h3>
+      <div class="notice">This dashboard is for study/demo purpose. Do not use real credentials here.</div>
+    </div>
+  </div>
+
+<script type="module" src="firebase.js"></script>
+<script type="module" src="admin.js"></script>
+</body>
+</html>

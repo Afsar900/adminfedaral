@@ -1,0 +1,1 @@
+Admin panel updated for study project with headline 'VAI KO VULNA MAT'. Do not store real credentials. Replace firebase.js config if needed.
